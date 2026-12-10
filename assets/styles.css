@@ -1,0 +1,322 @@
+/* Radianics — Scientific & Enterprise Design System
+   Inspired by Linear, Vercel Analytics, Stripe Dashboard, and MATLAB */
+
+.stApp {
+    background: #FFFFFF;
+    color: #20272B;
+}
+
+html, body {
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    color: #20272B;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Main workspace */
+.block-container {
+    max-width: 1320px;
+    padding-top: 1.75rem;
+    padding-bottom: 2.5rem;
+    padding-left: 2.25rem;
+    padding-right: 2.25rem;
+}
+
+/* Typography */
+h1 {
+    font-size: 26px !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.025em;
+    color: #20272B;
+    margin-bottom: 0.2rem !important;
+}
+
+h2 {
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.015em;
+    color: #20272B;
+    margin-top: 0.5rem !important;
+}
+
+h3 {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    color: #20272B;
+}
+
+/* Breadcrumb bar (Linear style) */
+.rad-breadcrumb {
+    font-size: 12.5px;
+    color: #687078;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    margin-bottom: 0.35rem;
+}
+.rad-breadcrumb span {
+    color: #20272B;
+}
+
+/* Sidebar (Linear / Stripe style) */
+[data-testid="stSidebar"] {
+    background-color: #F7F8FA;
+    border-right: 1px solid #DFE4E7;
+}
+
+[data-testid="stSidebar"] [data-testid="stImage"] {
+    padding: 4px 2px 2px 2px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 2px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #20272B;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin: 0;
+    width: 100%;
+    transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label > div:first-child {
+    display: none;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background-color: #ECEFF2;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+    background-color: #EBF5F7;
+    color: #168A9D;
+    font-weight: 600;
+    box-shadow: inset 3px 0 0 #168A9D;
+}
+
+/* Buttons */
+.stButton button,
+.stFormSubmitButton button,
+.stDownloadButton button {
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 13.5px;
+    min-height: 38px;
+    box-shadow: none !important;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.stButton button[kind="primary"],
+.stFormSubmitButton button[kind="primary"] {
+    background-color: #168A9D;
+    border-color: #168A9D;
+    color: #FFFFFF;
+}
+
+.stButton button[kind="primary"]:hover,
+.stFormSubmitButton button[kind="primary"]:hover {
+    background-color: #127586;
+    border-color: #127586;
+}
+
+/* Vercel Analytics / Stripe Metric Cards */
+[data-testid="stMetric"] {
+    padding: 16px 18px;
+    background: #FFFFFF;
+    border: 1px solid #DFE4E7;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03);
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 24px !important;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+    color: #20272B;
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #687078;
+}
+
+/* Experiment Forms */
+[data-testid="stForm"] {
+    background-color: #F7F8FA;
+    border: 1px solid #DFE4E7;
+    border-radius: 8px;
+    padding: 20px 22px;
+}
+
+/* Scientific Chart Containers (MATLAB / Vercel style) */
+[data-testid="stPlotlyChart"] {
+    background: #FFFFFF;
+    border: 1px solid #DFE4E7;
+    border-radius: 8px;
+    padding: 10px 10px 4px 10px;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03);
+}
+
+/* Overview Header & Status Strip (Vercel Analytics style) */
+.rad-header-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 1rem;
+}
+.rad-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #20272B;
+    background: #F7F8FA;
+    border: 1px solid #DFE4E7;
+    border-radius: 999px;
+    padding: 4px 12px;
+}
+.rad-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #168A9D;
+    display: inline-block;
+}
+
+/* Stripe-style Session Readiness Card */
+.rad-panel {
+    background: #FFFFFF;
+    border: 1px solid #DFE4E7;
+    border-radius: 8px;
+    padding: 16px 18px;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03);
+}
+.rad-panel-title {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #20272B;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.rad-progress-track {
+    width: 100%;
+    height: 6px;
+    background: #EEF1F3;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+.rad-progress-fill {
+    height: 100%;
+    background: #168A9D;
+    border-radius: 999px;
+}
+.rad-session-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid #F1F3F5;
+    font-size: 13px;
+}
+.rad-session-row:last-child {
+    border-bottom: none;
+}
+.rad-session-name {
+    color: #20272B;
+    font-weight: 500;
+}
+.rad-badge-done {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #168A9D;
+}
+.rad-badge-idle {
+    font-size: 11.5px;
+    color: #687078;
+}
+
+/* Overview Laboratory Cards */
+.rad-lab-card {
+    background: #FFFFFF;
+    border: 1px solid #DFE4E7;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+    transition: border-color 0.15s ease;
+}
+.rad-lab-card:hover {
+    border-color: #168A9D;
+}
+.rad-lab-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+.rad-lab-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #20272B;
+}
+.rad-lab-badge {
+    font-size: 11px;
+    font-weight: 600;
+    color: #168A9D;
+    background: #EBF5F7;
+    padding: 2px 7px;
+    border-radius: 4px;
+    letter-spacing: 0.03em;
+}
+.rad-lab-desc {
+    font-size: 13px;
+    color: #687078;
+    line-height: 1.45;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 24px;
+    border-bottom: 1px solid #DFE4E7;
+}
+
+.stTabs [data-baseweb="tab"] {
+    font-size: 13.5px;
+    font-weight: 500;
+    padding: 10px 2px;
+    color: #687078;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #168A9D !important;
+    font-weight: 600;
+}
+
+/* Tables */
+[data-testid="stDataFrame"] {
+    border: 1px solid #DFE4E7;
+    border-radius: 8px;
+}
+
+/* Separators */
+hr {
+    border-color: #DFE4E7 !important;
+    margin: 1.25rem 0 !important;
+}
+
+/* Laptop displays (1366x768) */
+@media (max-width: 1200px) {
+    .block-container {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+}
