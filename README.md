@@ -31,7 +31,17 @@
 **Radianics** brings physical-layer wireless simulation, multicarrier OFDM analysis, fading channel modeling, machine-learning fault diagnosis, and link-budget planning into a single CPU-friendly Streamlit application. Every simulation runs live using **NVIDIA Sionna PHY** (`Mapper`, `AWGN`, `Demapper`), **PyTorch**, **SciPy**, and **Scikit-learn** with deterministic random seeds and zero hardcoded dashboard data.
 
 ---
+## Quick Start
 
+[Download Radianics](https://github.com/PrajwalK-2007/Radianics/archive/refs/heads/main.zip) | [Installation Guide](INSTALL.md)
+
+- No dedicated NVIDIA GPU required.
+- No CUDA installation required.
+- Runs locally on compatible laptops.
+- No paid APIs or subscriptions required.
+
+Follow the installation guide to set up and launch Radianics.
+---
 ## Laboratories
 
 | # | Laboratory | Key Capabilities | Export |
